@@ -46,3 +46,4 @@ Subdir=templates
 MatchFile=node/view/full/myobject_child.tpl
 Match[parent_object_remode_id]=MYOBJECT
 
+**Official status:** Officially Approved for Exponential 6.
