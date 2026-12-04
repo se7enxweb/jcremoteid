@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/jcremoteid-ls",
-    "description": "jcRemoteID Datatype (OpenContent Fork)",
+    "name": "se7enxweb/jcremoteid",
+    "description": "A datatype that lets Exponential editors manage object and node remote IDs in edit mode.",
     "type": "exponential-extension",
     "authors": [
         {
